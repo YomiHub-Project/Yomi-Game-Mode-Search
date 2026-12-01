@@ -12,7 +12,7 @@
       "id": "nexus", "name": "Nexus Mods", "url": "https://www.nexusmods.com/", "type": "api",
       "api": "https://api.nexusmods.com/v2/graphql", "apiKeyRequired": false, "nsfw": true,
       "note": "The launcher sends an API key if configured; downloads use the v1 API and may require a key/account.",
-      "games": {"gi": "genshinimpact", "gta5": "gta5", "hsr": "honkaistarrail", "tof": "toweroffantasy", "wuwa": "wutheringwaves", "zzz": "zenlesszonezero", "w3": "witcher3"}
+      "games": {"gi": "genshinimpact", "gta5": "gta5", "hsr": "honkaistarrail", "tof": "toweroffantasy", "wuwa": "wutheringwaves", "zzz": "zenlesszonezero", "w3": "witcher3", "lol": "leagueoflegends"}
     },
     {"id": "moddb", "name": "ModDB", "url": "https://www.moddb.com/", "type": "web", "api": null, "apiKeyRequired": false, "nsfw": null, "games": {}},
     {"id": "curseforge", "name": "CurseForge", "url": "https://www.curseforge.com/", "type": "api", "api": "https://api.curseforge.com/v1/mods/search", "apiKeyRequired": true, "nsfw": null, "games": {}},
@@ -26,6 +26,6 @@
     {"id": "flightsimto", "name": "Flightsim.to", "url": "https://flightsim.to/", "type": "web", "api": null, "apiKeyRequired": false, "nsfw": null, "games": {}},
     {"id": "spacedock", "name": "SpaceDock", "url": "https://spacedock.info/", "type": "api", "api": "https://spacedock.info/api/search/mod", "apiKeyRequired": false, "nsfw": null, "games": {}},
     {"id": "modworkshop", "name": "ModWorkshop", "url": "https://modworkshop.net/", "type": "api", "api": "https://api.modworkshop.net/mods", "apiKeyRequired": false, "nsfw": null, "games": {}},
-    {"id": "runeforge", "name": "RuneForge", "url": "https://www.runeforge.io/", "type": "web", "api": null, "apiKeyRequired": false, "nsfw": null, "games": {}}
+    {"id": "runeforge", "name": "RuneForge", "url": "https://www.runeforge.io/", "type": "web", "api": null, "apiKeyRequired": false, "nsfw": null, "games": {"lol": "runeforge"}}
   ]
 }
