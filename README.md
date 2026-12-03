@@ -14,11 +14,15 @@ Danh mục nguồn tìm mod / Mod search source catalog for Yomi-Game Mod Launch
 
 ## Giới thiệu / About
 
-`sources.json` records the 15 sources already recognized by the launcher, including public API endpoints or browser-only access. It contains no scraping or challenge-bypass code.
+`sources.json` ghi 15 nguồn tìm mod (sheet "Website Game Mod") mà launcher dùng: API công khai (GameBanana, Modrinth, Thunderstore, SpaceDock, ModWorkshop; Nexus/CurseForge cần API key) và trang không có API.
+
+Từ **0.1.0**, trang không có API (ModDB, AyakaMods, Steam Workshop, GTA5-Mods, ModTheSims, Planet Minecraft, Flightsim.to, RuneForge) mở trong **trình duyệt trong app** (WebView2 trên Windows 10+, WebView trên Android): tải mod ngay trong app, app lưu link trang mod + link tải (`.yomi_source.json`, `source_url.txt`). Windows 7/8 vẫn mở trình duyệt ngoài. Không có mã cào dữ liệu hay vượt Cloudflare/CAPTCHA: đây là trình duyệt thật, người dùng tự qua bước kiểm tra nếu có.
+
+`sources.json` lists the 15 mod sources; from 0.1.0 web-only sites open in the in-app browser (WebView2 on Windows 10+, WebView on Android) and downloads go straight into the app with the mod page and download links saved. No scraping or challenge bypass.
 
 ## Bắt đầu / Getting started
 
-Read [EXTENSION_SEARCH_GUIDE.md](EXTENSION_SEARCH_GUIDE.md). The launcher integration for this catalog is under development for 0.0.9.
+Đọc [EXTENSION_SEARCH_GUIDE.md](EXTENSION_SEARCH_GUIDE.md). Trong app: **Tìm mod** → chọn game (theo extension đã cài) → chọn nguồn.
 
 ## Sử dụng / Usage
 
