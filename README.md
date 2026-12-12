@@ -9,6 +9,7 @@ Danh mục nguồn tìm mod / Mod search source catalog for Yomi-Game Mod Launch
 - [Sử dụng / Usage](#sử-dụng--usage)
 - [Kiểm thử / Tests](#kiểm-thử--tests)
 - [Phát hành / Deployment](#phát-hành--deployment)
+- [Xây dựng bằng / Built Using](#xây-dựng-bằng--built-using)
 - [Tác giả / Authors](#tác-giả--authors)
 - [Ghi nhận / Acknowledgements](#ghi-nhận--acknowledgements)
 
@@ -36,9 +37,14 @@ Validate JSON syntax, unique source IDs, 15 entries and mappings against extensi
 
 Publish `sources.json` on the default branch. The launcher must validate untrusted data and retain its built-in fallback.
 
+## Xây dựng bằng / Built Using
+
+- JSON catalog (`sources.json`, schema 1)
+- [Yomi-Game Mod Launcher](https://github.com/YomiHub-Project/Yomi-Game-Mode) — C++17 / Win32 native + Microsoft Edge WebView2 (`src/catalogs.cpp`, `src/search.cpp`, `src/webview.cpp`), Kotlin / Jetpack Compose + Android WebView
+
 ## Tác giả / Authors
 
-Yomi-Project. Each linked source is operated by its respective authors and is subject to its own terms.
+Yomi-Project. Each linked source is operated by its respective authors and is subject to its own terms. See [CREDITS.md](CREDITS.md) for the full project list.
 
 ## Ghi nhận / Acknowledgements
 
